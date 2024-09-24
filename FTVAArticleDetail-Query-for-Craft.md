@@ -1,5 +1,5 @@
 # Query to view FTVAArticleDetail.gql in Craft
-## The data it returns https://github.com/UCLALibrary/ftva-website-nuxt/wiki/FTVAArticleDetail-Query-for-Craft
+## [The data the query returns](https://github.com/UCLALibrary/ftva-website-nuxt/wiki/FTVAArticleDetail-Query-for-Craft) 
 
 In the Query variables section add this (or the slug you want to view):
 `{"slug": "test-coronae-borealis-nova"}`
