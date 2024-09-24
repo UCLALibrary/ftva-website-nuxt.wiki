@@ -69,45 +69,45 @@ query FTVAArticleDetail($slug: [String!]) {
   }
 }
 
-    fragment AllFtvaFpb on ElementInterface {
-    blocks:allFtvaFpb {
-      typeHandle
-      ... on allFtvaFpb_callToAction_BlockType {
-        ... BlockCallToActionFragment
-      }
-      ... on allFtvaFpb_contactInfo_BlockType {
-        ... BlockContactInfoFragment
-      }
-      ... on allFtvaFpb_form_BlockType {
-        ... BlockFormFragment
-      }
-      ... on allFtvaFpb_horizontalDivider_BlockType {
-        ... BlockHorizontalDividerFragment
-      }
-      ... on allFtvaFpb_impactNumberCards_BlockType {
-        ... BlockImpactNumberCardsFragment
-      }
-      ... on allFtvaFpb_mediaGallery_BlockType {
-        ... BlockMediaGalleryFragment
-      }
-      ... on allFtvaFpb_mediaWithText_BlockType {
-        ... BlockMediaWithTextFragment
-      }
-      ... on allFtvaFpb_pullQuote_BlockType {
-        ... BlockPullQuoteFragment
-      }
-      ... on allFtvaFpb_richText_BlockType {
-        ... BlockRichTextFragment
-      }
-      ... on allFtvaFpb_simpleCards_BlockType {
-        ... BlockSimpleCardsFragment
-      }
-      ... on allFtvaFpb_textColumns_BlockType {
-        ... BlockTextColumnsFragment
-      }
+fragment AllFtvaFpb on ElementInterface {
+  blocks: allFtvaFpb {
+    typeHandle
+    ... on allFtvaFpb_callToAction_BlockType {
+      ...BlockCallToActionFragment
+    }
+    ... on allFtvaFpb_contactInfo_BlockType {
+      ...BlockContactInfoFragment
+    }
+    ... on allFtvaFpb_form_BlockType {
+      ...BlockFormFragment
+    }
+    ... on allFtvaFpb_horizontalDivider_BlockType {
+      ...BlockHorizontalDividerFragment
+    }
+    ... on allFtvaFpb_impactNumberCards_BlockType {
+      ...BlockImpactNumberCardsFragment
+    }
+    ... on allFtvaFpb_mediaGallery_BlockType {
+      ...BlockMediaGalleryFragment
+    }
+    ... on allFtvaFpb_mediaWithText_BlockType {
+      ...BlockMediaWithTextFragment
+    }
+    ... on allFtvaFpb_pullQuote_BlockType {
+      ...BlockPullQuoteFragment
+    }
+    ... on allFtvaFpb_richText_BlockType {
+      ...BlockRichTextFragment
+    }
+    ... on allFtvaFpb_simpleCards_BlockType {
+      ...BlockSimpleCardsFragment
+    }
+    ... on allFtvaFpb_textColumns_BlockType {
+      ...BlockTextColumnsFragment
     }
   }
-  
+}
+
 fragment Image on AssetInterface {
   id
   src: url(transform: "fullscreen")
@@ -132,208 +132,213 @@ fragment MediaAsset on AssetInterface {
 }
 
 fragment BlockCallToActionFragment on ElementInterface {
-    id
-    typeHandle
-    callToAction {
-        ... on callToAction_callToAction_BlockType {
-            id
-            titleCta
-            summary
-            icon
-            buttonText
-            buttonUrl: buttonLink
-            backgroundColor
-        }
+  id
+  typeHandle
+  callToAction {
+    ... on callToAction_callToAction_BlockType {
+      id
+      titleCta
+      summary
+      icon
+      buttonText
+      buttonUrl: buttonLink
+      backgroundColor
     }
+  }
 }
 
 fragment BlockContactInfoFragment on ElementInterface {
-    id
-    typeHandle
-    contactInfo {
-        ... on contactInfo_contactInfo_BlockType {
-            id
-        }
+  id
+  typeHandle
+  contactInfo {
+    ... on contactInfo_contactInfo_BlockType {
+      id
     }
+  }
 }
 
 fragment BlockFormFragment on ElementInterface {
-    id
-    form
-    typeHandle
-    sectionTitle: titleGeneral
-    sectionSummary: summary
+  id
+  form
+  typeHandle
+  sectionTitle: titleGeneral
+  sectionSummary: summary
 }
 
 fragment BlockHorizontalDividerFragment on ElementInterface {
-    id
-    typeHandle
-    horizontalDivider
+  id
+  typeHandle
+  horizontalDivider
 }
 
 fragment BlockImpactNumberCardsFragment on ElementInterface {
+  id
+  typehandle
+  sectionSummary: summary
+  sectionTitle: titleGeneral
+  impactNumberCards {
+    ... on impactNumberCards_impactNumberCard_BlockType {
+      id
+      title: titleGeneral
+      text: description
+      impactNumber
+    }
+  }
+  ... on impactReportFpb_impactNumberCards_BlockType {
     id
     typehandle
     sectionSummary: summary
     sectionTitle: titleGeneral
     impactNumberCards {
-        ... on impactNumberCards_impactNumberCard_BlockType {
-            id
-            title: titleGeneral
-            text: description
-            impactNumber
-        }
-    }
-    ... on impactReportFpb_impactNumberCards_BlockType {
+      ... on impactNumberCards_impactNumberCard_BlockType {
         id
-        typehandle
-        sectionSummary: summary
-        sectionTitle: titleGeneral
-        impactNumberCards {
-            ... on impactNumberCards_impactNumberCard_BlockType {
-                id
-                title: titleGeneral
-                text: description
-                impactNumber
-            }
-        }
+        title: titleGeneral
+        text: description
+        impactNumber
+      }
     }
+  }
 }
 
 fragment BlockMediaGalleryFragment on ElementInterface {
+  dataId: id
+  sectionTitle: titleGeneral
+  sectionSummary: summary
+  mediaGalleryStyle
+  mediaGallery {
     dataId: id
-    sectionTitle: titleGeneral
-    sectionSummary: summary
-    mediaGalleryStyle
-    mediaGallery {
-        dataId: id
-        captionTitle: captionHeading
-        captionText: caption
-        altText
-        sortOrder
-        ... on mediaGallery_image_BlockType {
-            item: imageFile {
-                ...MediaAsset
-            }
-        }
-        ... on mediaGallery_audio_BlockType {
-            item: audioFile {
-                ...MediaAsset
-            }
-            embedCode: audioEmbedCode
-            coverImage {
-              ...MediaAsset
-            }
-        }
-        ... on mediaGallery_video_BlockType {
-            item: videoFile {
-                ...MediaAsset
-            }
-            embedCode: embedCode
-            coverImage {
-              ...MediaAsset
-            }
-        }
+    captionTitle: captionHeading
+    captionText: caption
+    altText
+    sortOrder
+    ... on mediaGallery_image_BlockType {
+      item: imageFile {
+        ...MediaAsset
+      }
     }
+    ... on mediaGallery_audio_BlockType {
+      item: audioFile {
+        ...MediaAsset
+      }
+      embedCode: audioEmbedCode
+      coverImage {
+        ...MediaAsset
+      }
+    }
+    ... on mediaGallery_video_BlockType {
+      item: videoFile {
+        ...MediaAsset
+      }
+      embedCode: embedCode
+      coverImage {
+        ...MediaAsset
+      }
+    }
+  }
 }
 
 fragment BlockMediaWithTextFragment on ElementInterface {
-    dataId : id
-    typeHandle
-    sectionTitle: titleGeneral
-    sectionSummary: summary
-    mediaWithText {
-        ... on mediaWithText_mediaEmbed_BlockType {
-            titleLink: titleEmbed
-            description
-            coverImage {
-                ...MediaAsset
-            }
-            buttonText
-            buttonUrl
-            embedCode
-            typeMedia
-        }
-        ... on mediaWithText_mediaUpload_BlockType {
-            titleUpload
-            description
-            buttonText
-            buttonUrl
-            coverImage {
-                ...MediaAsset
-            }
-            item: upload {
-                ...MediaAsset
-            }
-            typeMedia
-        }
+  dataId: id
+  typeHandle
+  sectionTitle: titleGeneral
+  sectionSummary: summary
+  mediaWithText {
+    ... on mediaWithText_mediaEmbed_BlockType {
+      titleLink: titleEmbed
+      description
+      coverImage {
+        ...MediaAsset
+      }
+      buttonText
+      buttonUrl
+      embedCode
+      typeMedia
     }
+    ... on mediaWithText_mediaUpload_BlockType {
+      titleUpload
+      description
+      buttonText
+      buttonUrl
+      coverImage {
+        ...MediaAsset
+      }
+      item: upload {
+        ...MediaAsset
+      }
+      typeMedia
+    }
+  }
 }
 
 fragment BlockPullQuoteFragment on ElementInterface {
-    id
-    typeHandle
-    pullQuote {
-        ... on pullQuote_pullQuote_BlockType {
-            text
-            attribution
-        }
+  id
+  typeHandle
+  pullQuote {
+    ... on pullQuote_pullQuote_BlockType {
+      text
+      attribution
     }
+  }
 }
 
 fragment BlockRichTextFragment on ElementInterface {
-    richText
-    typeHandle
-    sectionTitle: titleGeneral
+  richText
+  typeHandle
+  sectionTitle: titleGeneral
 }
 
 fragment BlockSimpleCardsFragment on ElementInterface {
-    id
-    typeHandle
-    sectionTitle: titleGeneral
-    sectionSummary: summary
-    cards: simpleCards {
-        ... on simpleCards_internalServiceOrResource_BlockType {
-            id
-            typeHandle
-            contentLink {
-                id
-                uri
-                slug
-                title
-                summary
-                externalResourceUrl
-            }
-        }
-        ... on simpleCards_externalServiceOrResource_BlockType {
-            id
-            typeHandle
-            title: titleGeneral
-            summary
-            externalLink
-        }
+  id
+  typeHandle
+  sectionTitle: titleGeneral
+  sectionSummary: summary
+  cards: simpleCards {
+    ... on simpleCards_internalServiceOrResource_BlockType {
+      id
+      typeHandle
+      contentLink {
+        id
+        uri
+        slug
+        title
+        summary
+        externalResourceUrl
+      }
     }
+    ... on simpleCards_externalServiceOrResource_BlockType {
+      id
+      typeHandle
+      title: titleGeneral
+      summary
+      externalLink
+    }
+  }
 }
 
 fragment BlockTextColumnsFragment on ElementInterface {
-    id
-    typeHandle
-    sectionTitle: titleGeneral
-    sectionSummary: summary
-    textColumns {
-      titleHeading
-      mainText
-    }
+  id
+  typeHandle
+  sectionTitle: titleGeneral
+  sectionSummary: summary
+  textColumns {
+    titleHeading
+    mainText
+  }
 }
 ```
 
-## This is the data it returns currectly:
+## This is the data it returns currently:
 
 ```
 {
   data: {
     ftvaArticle: {
+      id: "3264674",
+      typeHandle: "ftvaArticle",
+      postDate: "2024-09-20T00:49:00-07:00",
       title: "TEST -  Coronae Borealis Nova",
+      slug: "test-coronae-borealis-nova",
+      uri: "articles/test-coronae-borealis-nova",
       imageCarousel: [
         {
           image: [
@@ -582,7 +587,144 @@ fragment BlockTextColumnsFragment on ElementInterface {
           ]
         }
       ]
-    }
+    },
+    ftvaRecentPosts: [
+      {
+        id: "3156832",
+        title: "TEST - Tom Reed’s “For Members Only”: Black Perspectives on Local L.A. TV",
+        articleCategories: [
+          {
+            title: "Featured"
+          },
+          {
+            title: "Announcement"
+          }
+        ],
+        imageCarousel: [
+          {
+            image: [
+              {
+                id: "3156835",
+                src: "https://static.library.ucla.edu/craftassetstest/images/_fullscreen/TomReed_MalcolmX.webp",
+                height: 1813,
+                width: 2560,
+                srcset: "https://static.library.ucla.edu/craftassetstest/images/_375xAUTO_crop_center-center_none/TomReed_MalcolmX.webp 375w, https://static.library.ucla.edu/craftassetstest/images/_960xAUTO_crop_center-center_none/TomReed_MalcolmX.webp 960w, https://static.library.ucla.edu/craftassetstest/images/_1280xAUTO_crop_center-center_none/TomReed_MalcolmX.webp 1280w, https://static.library.ucla.edu/craftassetstest/images/_1920xAUTO_crop_center-center_none/TomReed_MalcolmX.webp 1920w, https://static.library.ucla.edu/craftassetstest/images/_2560xAUTO_crop_center-center_none/TomReed_MalcolmX.webp 2560w",
+                alt: "Tom Reed hosting an episode exploring the teachings of Malcolm X",
+                focalPoint: [
+                  0.5,
+                  0.5
+                ]
+              }
+            ]
+          }
+        ],
+        postDate: "July 02, 2024"
+      },
+      {
+        id: "3264674",
+        title: "TEST -  Coronae Borealis Nova",
+        articleCategories: [
+          {
+            title: "Interview"
+          }
+        ],
+        imageCarousel: [
+          {
+            image: [
+              {
+                id: "3264676",
+                src: "https://static.library.ucla.edu/craftassetstest/FTVA/_fullscreen/T-Coronae-Borealis-nova.jpg",
+                height: 1426,
+                width: 2560,
+                srcset: "https://static.library.ucla.edu/craftassetstest/FTVA/_375xAUTO_crop_center-center_none/T-Coronae-Borealis-nova.jpg 375w, https://static.library.ucla.edu/craftassetstest/FTVA/_960xAUTO_crop_center-center_none/T-Coronae-Borealis-nova.jpg 960w, https://static.library.ucla.edu/craftassetstest/FTVA/_1280xAUTO_crop_center-center_none/T-Coronae-Borealis-nova.jpg 1280w, https://static.library.ucla.edu/craftassetstest/FTVA/_1920xAUTO_crop_center-center_none/T-Coronae-Borealis-nova.jpg 1920w, https://static.library.ucla.edu/craftassetstest/FTVA/_2560xAUTO_crop_center-center_none/T-Coronae-Borealis-nova.jpg 2560w",
+                alt: null,
+                focalPoint: [
+                  0.5,
+                  0.5
+                ]
+              }
+            ]
+          }
+        ],
+        postDate: "September 20, 2024"
+      },
+      {
+        id: "3266907",
+        title: "TEST - Hot Air Balloons",
+        articleCategories: [
+          {
+            title: "Collections"
+          }
+        ],
+        imageCarousel: [
+          {
+            image: [
+              {
+                id: "3267149",
+                src: "https://static.library.ucla.edu/craftassetstest/FTVA/_fullscreen/balloons-1.jpg",
+                height: 1347,
+                width: 2560,
+                srcset: "https://static.library.ucla.edu/craftassetstest/FTVA/_375xAUTO_crop_center-center_none/balloons-1.jpg 375w, https://static.library.ucla.edu/craftassetstest/FTVA/_960xAUTO_crop_center-center_none/balloons-1.jpg 960w, https://static.library.ucla.edu/craftassetstest/FTVA/_1280xAUTO_crop_center-center_none/balloons-1.jpg 1280w, https://static.library.ucla.edu/craftassetstest/FTVA/_1920xAUTO_crop_center-center_none/balloons-1.jpg 1920w, https://static.library.ucla.edu/craftassetstest/FTVA/_2560xAUTO_crop_center-center_none/balloons-1.jpg 2560w",
+                alt: null,
+                focalPoint: [
+                  0.5,
+                  0.5
+                ]
+              }
+            ]
+          },
+          {
+            image: [
+              {
+                id: "3267372",
+                src: "https://static.library.ucla.edu/craftassetstest/FTVA/_fullscreen/ballon-heating.jpg",
+                height: 1921,
+                width: 2560,
+                srcset: "https://static.library.ucla.edu/craftassetstest/FTVA/_375xAUTO_crop_center-center_none/ballon-heating.jpg 375w, https://static.library.ucla.edu/craftassetstest/FTVA/_960xAUTO_crop_center-center_none/ballon-heating.jpg 960w, https://static.library.ucla.edu/craftassetstest/FTVA/_1280xAUTO_crop_center-center_none/ballon-heating.jpg 1280w, https://static.library.ucla.edu/craftassetstest/FTVA/_1920xAUTO_crop_center-center_none/ballon-heating.jpg 1920w, https://static.library.ucla.edu/craftassetstest/FTVA/_2560xAUTO_crop_center-center_none/ballon-heating.jpg 2560w",
+                alt: null,
+                focalPoint: [
+                  0.5,
+                  0.5
+                ]
+              }
+            ]
+          },
+          {
+            image: [
+              {
+                id: "3280534",
+                src: "https://static.library.ucla.edu/craftassetstest/FTVA/_fullscreen/kpil7j-21cut1large.webp",
+                height: 1664,
+                width: 2560,
+                srcset: "https://static.library.ucla.edu/craftassetstest/FTVA/_375xAUTO_crop_center-center_none/kpil7j-21cut1large.webp 375w, https://static.library.ucla.edu/craftassetstest/FTVA/_960xAUTO_crop_center-center_none/kpil7j-21cut1large.webp 960w, https://static.library.ucla.edu/craftassetstest/FTVA/_1280xAUTO_crop_center-center_none/kpil7j-21cut1large.webp 1280w, https://static.library.ucla.edu/craftassetstest/FTVA/_1920xAUTO_crop_center-center_none/kpil7j-21cut1large.webp 1920w, https://static.library.ucla.edu/craftassetstest/FTVA/_2560xAUTO_crop_center-center_none/kpil7j-21cut1large.webp 2560w",
+                alt: "many hot air balloons in the air",
+                focalPoint: [
+                  0.5,
+                  0.5
+                ]
+              }
+            ]
+          },
+          {
+            image: [
+              {
+                id: "3280543",
+                src: "https://static.library.ucla.edu/craftassetstest/FTVA/_fullscreen/temecula_balloons.jpg",
+                height: 1595,
+                width: 2560,
+                srcset: "https://static.library.ucla.edu/craftassetstest/FTVA/_375xAUTO_crop_center-center_none/temecula_balloons.jpg 375w, https://static.library.ucla.edu/craftassetstest/FTVA/_960xAUTO_crop_center-center_none/temecula_balloons.jpg 960w, https://static.library.ucla.edu/craftassetstest/FTVA/_1280xAUTO_crop_center-center_none/temecula_balloons.jpg 1280w, https://static.library.ucla.edu/craftassetstest/FTVA/_1920xAUTO_crop_center-center_none/temecula_balloons.jpg 1920w, https://static.library.ucla.edu/craftassetstest/FTVA/_2560xAUTO_crop_center-center_none/temecula_balloons.jpg 2560w",
+                alt: "Temecula balloons",
+                focalPoint: [
+                  0.5,
+                  0.5
+                ]
+              }
+            ]
+          }
+        ],
+        postDate: "September 20, 2024"
+      }
+    ]
   }
 }
 ```
