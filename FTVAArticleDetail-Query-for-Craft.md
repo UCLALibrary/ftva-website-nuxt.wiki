@@ -52,7 +52,7 @@ query FTVAArticleDetail($slug: [String!]) {
 
 
     # Flexible Page Block Collection (FPBs)
-    ...AllFpb
+    ...AllFtvaFpb
   }
 }
 
