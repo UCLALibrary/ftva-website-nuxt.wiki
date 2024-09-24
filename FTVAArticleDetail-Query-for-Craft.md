@@ -14,14 +14,13 @@ You can copy everything below into craft and get the query:
 
 ```
 query FTVAArticleDetail($slug: [String!]) {
-  ftvaArticle: entry(section: "ftvaArticle", slug: $slug)  {
+  ftvaArticle: entry(section: "ftvaArticle", slug: $slug) {
     id
     typeHandle
     postDate
     title
     slug
     uri
-
     imageCarousel {
       ... on imageCarousel_imageCarousel_BlockType {
         image {
@@ -30,8 +29,6 @@ query FTVAArticleDetail($slug: [String!]) {
         creditText
       }
     }
-
-    # CardMeta
     articleCategories {
       title
     }
@@ -48,11 +45,27 @@ query FTVAArticleDetail($slug: [String!]) {
     }
     aboutTheAuthor
 
-    # SectionTeaserCard (Recent posts)
-
-
-    # Flexible Page Block Collection (FPBs)
     ...AllFtvaFpb
+  }
+  ftvaRecentPosts: entries(
+    section: "ftvaArticle"
+    limit: 3
+    orderBy: "postDate ASC"
+  ) {
+    id
+    title
+    id
+    articleCategories {
+      title
+    }
+    imageCarousel {
+      ... on imageCarousel_imageCarousel_BlockType {
+        image {
+          ...Image
+        }
+      }
+    }
+    postDate @formatDateTime(format: "mm d, Y", timezone: "America/Los_Angeles")
   }
 }
 
