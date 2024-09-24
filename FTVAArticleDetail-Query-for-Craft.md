@@ -13,7 +13,7 @@ You can copy everything below into craft and get the query:
 ```
 query FTVAArticleDetail($slug: [String!]) {
   ftvaArticle: entry(section: "ftvaArticle", slug: $slug)  {
-        id
+    id
     typeHandle
     postDate
     title
@@ -28,6 +28,8 @@ query FTVAArticleDetail($slug: [String!]) {
         creditText
       }
     }
+
+    # CardMeta
     articleCategories {
       title
     }
@@ -42,11 +44,15 @@ query FTVAArticleDetail($slug: [String!]) {
         contributor
       }
     }
-      aboutTheAuthor
+    aboutTheAuthor
 
-      ...AllFtvaFpb
-    }
+    # SectionTeaserCard (Recent posts)
+
+
+    # Flexible Page Block Collection (FPBs)
+    ...AllFpb
   }
+}
 
     fragment AllFtvaFpb on ElementInterface {
     blocks:allFtvaFpb {
