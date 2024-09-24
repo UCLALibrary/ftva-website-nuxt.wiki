@@ -13,7 +13,13 @@ You can copy everything below into craft and get the query:
 ```
 query FTVAArticleDetail($slug: [String!]) {
   ftvaArticle: entry(section: "ftvaArticle", slug: $slug)  {
+        id
+    typeHandle
+    postDate
     title
+    slug
+    uri
+
     imageCarousel {
       ... on imageCarousel_imageCarousel_BlockType {
         image {
@@ -36,8 +42,9 @@ query FTVAArticleDetail($slug: [String!]) {
         contributor
       }
     }
-    aboutTheAuthor
-     ...AllFtvaFpb
+      aboutTheAuthor
+
+      ...AllFtvaFpb
     }
   }
 
