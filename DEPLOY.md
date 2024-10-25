@@ -27,13 +27,14 @@ It will update the release number using semantic versioning based on the types o
 3. **Click Publish release**
 This will
 + deploy a build of the newly published release to production (prod)
-+ deploy main to test
 You **do not** have to also do a manual build.
 
 ![Screenshot 2024-10-25 at 10 27 11 AM](https://github.com/user-attachments/assets/f87a5c74-6c17-4683-b703-275350d21719)
 
 ---
 
+The test server always points to what is merged in main branch.
 
+---
 
 ![Screenshot 2024-10-25 at 11 26 17 AM](https://github.com/user-attachments/assets/02d21747-cc7b-4c77-8f8f-f1c30cb230fc)
