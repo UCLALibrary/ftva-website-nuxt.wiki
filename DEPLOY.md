@@ -17,7 +17,8 @@ When we want to deploy this site follow these steps
 2. **Click the pencil icon on the right**
 You will see something like this.  
 You probably do not need to change anything.  
-It will reflect all the work that has been done since the last release using semantic versioning.
+It will reflect all the work that has been done since the last release.  
+It will update the release number using semantic versioning based on the types of changes that were made.
 
 ![Screenshot 2024-10-25 at 10 26 22 AM](https://github.com/user-attachments/assets/902ef577-555a-4b4c-89f1-248188c8bc9e)
 
