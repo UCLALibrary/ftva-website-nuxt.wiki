@@ -252,7 +252,11 @@ describe('FlexibleSimpleCards', () => {
         ],
       }
     }
+  
+    const result = parseSimpleCard(block)
 
+    expect(result.cards[0].uri).toBe('/ftva-plan-your-visit')
+  })
 })
 
 ```
