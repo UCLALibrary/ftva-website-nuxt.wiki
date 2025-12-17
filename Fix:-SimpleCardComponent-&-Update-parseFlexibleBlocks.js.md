@@ -93,6 +93,46 @@ const classes = computed(() => [
 </template>
 ```
 
+### [ftva-website-nuxt](https://github.com/UCLALibrary/ftva-website-nuxt/blob/main/utils/parseFlexibleBlocks.js)
+
+```
+function parseSimpleCard(block) {
+  if (!block.cards || block.cards.length === 0) return null
+
+  const simpleCards = block.cards.map((card) => {
+    // External Resource
+    if (card.typeHandle === 'externalServiceOrResource' && card.titleGeneral) {
+      card = { ...card, title: card.titleGeneral }
+    }
+
+    // Internal Resource
+    if (card.typeHandle === 'internalServiceOrResource') {
+      const content = card.contentLink?.[0]
+
+      // Normalize title override
+      if (content?.titleGeneral) {
+        card = {
+          ...card,
+          contentLink: [{ ...content, title: content.titleGeneral }],
+        }
+      }
+
+      // ✅ ONLY normalize the field the frontend should use
+      if (card.uri) {
+        card = {
+          ...card,
+          uri: card.uri.replace(/^\/?ftva\//i, '/'),
+        }
+      }
+    }
+
+    return card
+  })
+
+  return { ...block, cards: simpleCards }
+}
+```
+
 ### Vitest unit test (FlexibleSimpleCards.spec.ts)
 ```
 import { describe, it, expect } from 'vitest'
@@ -197,44 +237,4 @@ describe('FlexibleSimpleCards', () => {
   })
 })
 
-```
-
-### [ftva-website-nuxt](https://github.com/UCLALibrary/ftva-website-nuxt)/utils/parseFlexibleBocks.js](https://github.com/UCLALibrary/ftva-website-nuxt/blob/main/utils/parseFlexibleBlocks.js)
-
-```
-function parseSimpleCard(block) {
-  if (!block.cards || block.cards.length === 0) return null
-
-  const simpleCards = block.cards.map((card) => {
-    // External Resource
-    if (card.typeHandle === 'externalServiceOrResource' && card.titleGeneral) {
-      card = { ...card, title: card.titleGeneral }
-    }
-
-    // Internal Resource
-    if (card.typeHandle === 'internalServiceOrResource') {
-      const content = card.contentLink?.[0]
-
-      // Normalize title override
-      if (content?.titleGeneral) {
-        card = {
-          ...card,
-          contentLink: [{ ...content, title: content.titleGeneral }],
-        }
-      }
-
-      // ✅ ONLY normalize the field the frontend should use
-      if (card.uri) {
-        card = {
-          ...card,
-          uri: card.uri.replace(/^\/?ftva\//i, '/'),
-        }
-      }
-    }
-
-    return card
-  })
-
-  return { ...block, cards: simpleCards }
-}
 ```
