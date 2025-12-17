@@ -235,6 +235,24 @@ describe('FlexibleSimpleCards', () => {
       to: 'https://library.ucla.edu',
     })
   })
+
+    it('falls back to slug when uri is null', () => {
+      const block = {
+        cards: [
+          {
+            typeHandle: 'internalServiceOrResource',
+            contentLink: [
+              {
+                uri: null,
+                slug: 'ftva-plan-your-visit',
+                title: 'Billy Wilder Theater',
+              },
+            ],
+          },
+        ],
+      }
+    }
+
 })
 
 ```
