@@ -1,7 +1,9 @@
-	modified:   components/CollectionTypeSection.vue
-	modified:   gql/queries/FTVACollectionDetail.gql
-	modified:   gql/queries/FTVACollectionType.gql
-	modified:   gql/queries/FTVACollectionTypeListing.gql
+This PR: https://github.com/UCLALibrary/ftva-website-nuxt/pull/328	
+
+modified:   components/CollectionTypeSection.vue
+modified:   gql/queries/FTVACollectionDetail.gql
+modified:   gql/queries/FTVACollectionType.gql
+modified:   gql/queries/FTVACollectionTypeListing.gql
 
 
 APPS-3653 Watch and Listen Online - images not being pulled from collections with items
