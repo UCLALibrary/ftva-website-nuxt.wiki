@@ -92,8 +92,27 @@ http://localhost:50022/collections/motion-picture/
 ---
 
 
-In the Life (in-the-life) and LA Rebllion (la-rebellion) are both ftvaCollectionListing (ftvaCollectionStory) 
+In the Life (in-the-life) and LA Rebellion (la-rebellion) are both ftvaCollectionListing (ftvaCollectionStory) 
 In Craft they are under Entries Collection Story (FTVA)
 + https://test-craft.library.ucla.edu/admin/entries/ftvaCollectionStory/3990584-in-the-life
 + https://test-craft.library.ucla.edu/admin/entries/ftvaCollectionStory/3974103-la-rebellion
 
+We added the spread operator (`...data.value.entry,`) to the indexer in `pages/collection/la-rebellion/index.vue` to get all of the data including the image which was not populating the <CollectionTypeSection>
+
+
+```
+// TODO This is creating an index of the content for ES search
+if (data.value.entry && import.meta.prerender) {
+  // Call the composable to use the indexing function
+  const { indexContent } = useContentIndexer()
+  const doc = {
+    ...data.value.entry,
+    title: data.value.entry.title,
+    titleSort: normalizeTitleForAlphabeticalBrowseBy(data.value.entry.title),
+    text: data.value.entry.summary,
+    uri: route.path,
+    sectionHandle: data.value.entry.sectionHandle,
+    ftvaCollectionType: data.value.entry.ftvaCollectionType,
+    groupName: 'Collections',
+  }
+```
