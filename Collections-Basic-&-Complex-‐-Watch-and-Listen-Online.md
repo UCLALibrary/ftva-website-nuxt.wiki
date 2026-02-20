@@ -1,14 +1,13 @@
 This PR: https://github.com/UCLALibrary/ftva-website-nuxt/pull/328	
 
-+ modified:   gql/queries/FTVACollectionDetail.gql
 + modified:   gql/queries/FTVACollectionType.gql
-
-Other files that we are looking at:
-+ components/CollectionTypeSection.vue
-+ gql/queries/FTVACollectionTypeListing.gql
++ modified:   pages/collections/la-rebellion/index.vue
 
 
-APPS-3653 Watch and Listen Online - images not being pulled from collections with items
+APPS-3653 Watch and Listen Online - images not being pulled from  
+collections with items like the Glodbergs https://test-craft.library.ucla.edu/admin/entries/ftvaCollection/3865653-the-goldbergs-on-the-radio  
+or  
+the Collection Story (FTVA) like LA Rebellion & In the Life (https://test-craft.library.ucla.edu/admin/entries/ftvaCollectionStory/3974103-la-rebellion)
 
 
 Description
