@@ -1,7 +1,7 @@
 This PR: https://github.com/UCLALibrary/ftva-website-nuxt/pull/328	
 
-modified:   gql/queries/FTVACollectionDetail.gql. 
-modified:   gql/queries/FTVACollectionType.gql
++ modified:   gql/queries/FTVACollectionDetail.gql. 
++ modified:   gql/queries/FTVACollectionType.gql
 
 Other files that we are looking at:
 + components/CollectionTypeSection.vue
