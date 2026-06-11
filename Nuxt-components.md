@@ -1,5 +1,3 @@
-## Nuxt components
-
 ###  `components/ListOfItemsCollection.vue`
 
 + This component gets called in `pages/collections/la-rebellion/filmography`
