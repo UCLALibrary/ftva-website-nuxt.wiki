@@ -69,7 +69,7 @@ overline
         }
 ```
 
-6. `tyles/ftva/_footer-links.scss`
+6. `styles/ftva/_footer-links.scss`
 
 ```
         .link-wrapper {
@@ -114,6 +114,7 @@ overline
           padding: 100px 0;
           text-align: center;
         }
+```
 
 2. `styles/slug-pages.scss`
 
