@@ -423,8 +423,17 @@
 
 ### Components
 
+1. `src/lib-components/ImageSlider.vue`
 
-### FTVA-Site
+```
+.caption {
+  @include ftva-caption;
+  padding-top: 15px;
+  width: 100%;
+  text-align: center;
+  color: ftvatokens.$medium-grey;
+}
+```
 
 </details>
 
@@ -437,9 +446,20 @@
 
 ### Components
 
-
-### FTVA-Site
-
-
+1. `BlockCampusMap.vue`
+1. `BlockCardWithIllustration.vue`
+1. `BlockEvent.vue`
+1. `BlockGenericList.vue`
+1. `ButtonHide.vue`
+1. `ButtonMore.vue`
+1. `ButtonShow.vue`
+1. `FooterSponsor.vue`
+1. `SearchResults.vue`
+1. `styles/default/_banner-featured.scss`
+1. `styles/default/_block-simple-card.scss`
+1. `styles/default/_staff-article-item.scss`
+1. `styles/default/_card-meta.scss`
+1. `styles/dlc/_banner-featured.scss`
+1. ``
 
 </details>
