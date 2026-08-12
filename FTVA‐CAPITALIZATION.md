@@ -2,9 +2,8 @@
 2. [ftva-emphasized-subtitle](https://github.com/UCLALibrary/ftva-website-nuxt/wiki/FTVA%E2%80%90CAPITALIZATION#ftva-emphasized-subtitle)
 3. [ftva-button-link](https://github.com/UCLALibrary/ftva-website-nuxt/wiki/FTVA%E2%80%90CAPITALIZATION#ftva-button-link)
 4. [ftva-caption](https://github.com/UCLALibrary/ftva-website-nuxt/wiki/FTVA%E2%80%90CAPITALIZATION#ftva-button-link)
-5. [Ongoing](https://github.com/UCLALibrary/ftva-website-nuxt/wiki/FTVA%E2%80%90CAPITALIZATION#5-ongoing)
+5. [ongoing](https://github.com/UCLALibrary/ftva-website-nuxt/wiki/FTVA%E2%80%90CAPITALIZATION#5-ongoing)
 6. [overline](https://github.com/UCLALibrary/ftva-website-nuxt/wiki/FTVA%E2%80%90CAPITALIZATION#overline)
-
 
 ---
 
