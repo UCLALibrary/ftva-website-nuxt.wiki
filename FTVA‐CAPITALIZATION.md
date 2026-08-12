@@ -395,6 +395,22 @@
 
 ### FTVA-Site
 
+1. `pages/search.vue`
+
+```
+    :deep(.ftva.nav-search) {
+      background-color: var(--pale-blue);
+      padding-bottom: 36px;
+
+      .bottom-row {
+        @include ftva-breadcrumb-inactive;
+        color: ftvaTokens.$medium-grey;
+
+        .bottom-link {
+          @include ftva-button-link;
+          color: ftvaTokens.$accent-blue;
+        }
+```
 
 </details>
 
