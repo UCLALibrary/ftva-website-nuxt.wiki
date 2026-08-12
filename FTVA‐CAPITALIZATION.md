@@ -7,11 +7,10 @@
 
 ---
 
-## ftva-subtitle-1
+## 1. ftva-subtitle-1
 
 <details>
   <summary>Click here to expand</summary>
-  <p>This is the hidden content that appears when you click the summary.</p>
 
 ### Components
 
@@ -175,7 +174,10 @@
 
 </details>
 
-## `ftva-emphasized-subtitle`
+## 2. `ftva-emphasized-subtitle`
+
+<details>
+  <summary>Click here to expand</summary>
 
 ### Components
 
@@ -324,10 +326,43 @@
       }
 ```
 
+</details>
+
 ---
 
-## `ftva-button-link`
+## 3. `ftva-button-link`
 
+<details>
+  <summary>Click here to expand</summary>
+
+### Components
+
+
+### FTVA-Site
+
+
+</details>
+
+---
+
+## 4. `ftva-caption`
+
+<details>
+  <summary>Click here to expand</summary>
+
+### Components
+
+
+### FTVA-Site
+
+</details>
+
+---
+
+## 5. `overline`
+
+<details>
+  <summary>Click here to expand</summary>
 
 ### Components
 
@@ -336,22 +371,4 @@
 
 
 
----
-
-## `ftva-caption`
-
-### Components
-
-
-### FTVA-Site
-
-
-
----
-
-## `overline`
-
-### Components
-
-
-### FTVA-Site
+</details>
