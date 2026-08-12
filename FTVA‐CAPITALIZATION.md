@@ -128,6 +128,8 @@
         }
 ```
 
+<img width="1118" height="302" alt="Screenshot 2026-08-12 at 10 21 30 AM" src="https://github.com/user-attachments/assets/cc46b297-ca6e-4c14-acf9-f2d1178eee37" />
+
 2. `styles/slug-pages.scss`
 
 ```
