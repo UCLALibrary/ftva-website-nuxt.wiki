@@ -194,6 +194,96 @@
 
 2. `styles/default/_definition-list.scss`
 
+```
+        dt {
+          @include ftva-emphasized-subtitle;
+          font-size: 20px;
+          color: ftvatokens.$subtitle-grey;
+          border-bottom: 1.5px solid ftvatokens.$subtitle-grey;
+        }
+```
+
+3. `styles/ftva/_block-card-with-image.scss`
+
+```
+      :deep(.date-time) {
+        position: absolute;
+        bottom: var(--space-s);
+        display: flex;
+        flex-direction: row;
+        
+        @include ftva-emphasized-subtitle;
+        color: ftvatokens.$accent-blue;
+        letter-spacing: .04px;
+```
+
+4. `styles/default/_block-card-with-image.scss`
+
+```
+  /* TODO Remove .date css rules for ftva as we are using ftva-date class where this component is used on the different templates*/
+  .date {
+    position: absolute;
+    bottom: var(--space-s);
+    display: flex;
+    flex-direction: row;
+
+    @include ftva-emphasized-subtitle;
+    color: ftvatokens.$accent-blue;
+    letter-spacing: .04px;
+
+    height: 70px;
+    overflow: hidden;
+  }
+
+  .ftva-date {
+    @include ftva-emphasized-subtitle;
+    color: ftvatokens.$accent-blue;
+    line-height: 1;
+    letter-spacing: .04px;
+    margin-top: auto;
+  }
+
+    .date {
+      position: absolute;
+      bottom: var(--space-s);
+      display: flex;
+      flex-direction: row;
+      height: 40px;
+
+      @include ftva-emphasized-subtitle;
+      color: ftvatokens.$accent-blue;
+      letter-spacing: .04px;
+      overflow: hidden;
+    }
+```
+
+5. `styles/ftva/_card-meta.scss`
+
+```
+  .parsed-start-time {
+    @include ftva-emphasized-subtitle;
+    color: ftvatokens.$accent-blue;
+  }
+```
+
+6. `styles/ftva/_flexible-block-card-mwith-image.scss`
+
+```
+    .byline-group {
+      @include ftva-emphasized-subtitle;
+      color: ftvatokens.$accent-blue;
+      letter-spacing: .04px;
+    }
+```
+
+7. `styles/ftva/_flexible-info.scss`
+
+```
+  :deep(.icon-with-link .text),
+    .info-address .rich-text {
+        @include ftva-emphasized-subtitle;
+  }
+```
 
 ### FTVA-Site
 
