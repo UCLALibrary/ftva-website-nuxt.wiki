@@ -487,21 +487,26 @@
 </details>
 
 ---
+---
 
-### 
-https://cinema.ucla.edu/billy-wilder-theater/
+### https://cinema.ucla.edu/billy-wilder-theater/
+
+`ftva-emphasized-subtitle`
 
 <details>
   <summary>Click here to expand</summary>
 
+<img width="974" height="453" alt="Screenshot 2026-08-12 at 9 57 05 AM" src="https://github.com/user-attachments/assets/e277425b-b8a6-4090-9340-bfc013377f24" />
 
 </details>
 
 ---
 
 
-### Flexible Info FTVA Contact Info Block
-https://cinema.ucla.edu/instructional-media-collections-services/
+### https://cinema.ucla.edu/instructional-media-collections-services/
+
+Flexible Info FTVA Contact Info Block
+
 
 <details>
   <summary>Click here to expand</summary>
@@ -510,4 +515,25 @@ https://cinema.ucla.edu/instructional-media-collections-services/
 <img width="1105" height="725" alt="Screenshot 2026-08-12 at 10 05 34 AM" src="https://github.com/user-attachments/assets/d5782963-6d9f-400a-a56a-2e5bf25c5ef3" />
 
 </details>
+
+---
+
+### https://cinema.ucla.edu/events/
+
+Data Loading in Progress
+
+
+<details>
+  <summary>Click here to expand</summary>
+
+<img width="924" height="277" alt="Screenshot 2026-08-12 at 10 15 07 AM" src="https://github.com/user-attachments/assets/68ce2d32-c4a4-4d05-b892-fdfd2e8de248" />
+
+
+</details>
+
+---
+
+
+
+
 
