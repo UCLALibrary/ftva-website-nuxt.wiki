@@ -287,7 +287,35 @@
 
 ### FTVA-Site
 
+1. `billy-wilder-theater.vue`
 
+```
+  .section-subtitle {
+    @include ftva-emphasized-subtitle;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  .map-address {
+    @include ftva-emphasized-subtitle;
+    color: ftvaTokens.$accent-blue;
+  }
+```
+
+2. `pages/index.vue`
+
+```
+      .card-meta .byline-group .schedule-item.date-created {
+        @include ftva-emphasized-subtitle;
+        color: ftvaTokens.$accent-blue;
+        margin-bottom: 0px;
+
+        /*.start-date {
+          margin-right: 26px;
+        }*/
+      }
+```
 
 ---
 
