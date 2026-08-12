@@ -1,0 +1,130 @@
+overline
+
+
+## ftva-subtitle-1
+##   Components & Styles:
+    1. BlockCardThreeColumn.vue
+      day
+        .day {
+          @include ftva-subtitle-1;
+          color: ftvatokens.$body-grey;
+        }
+        <time v-if="startDate"
+        class="day"
+        v-html="parsedFormatFullDay"
+        />
+
+    2. styles/default/_filters-dropdown.scss
+        // Filter Heading
+        .filter-group {
+          h3 {
+            text-transform: uppercase;
+            @include ftva-subtitle-1;
+            color: ftvatokens.$heading-grey;
+          }
+        }
+
+    3. styles/ftva/_block-screening-detail.scss
+        .ftva.block-screening-detail {
+          .count {
+            @include ftva-subtitle-1;
+            text-transform: none;
+            font-size: 18px;
+            font-weight: 400;
+            color: ftvatokens.$subtitle-grey;
+          }
+
+    4. styles/ftva/_block-staff-article-item.scss
+        .category {
+            @include ftva-subtitle-1;
+            font-size: 20px;
+            line-height: 1;
+            color: ftvatokens.$accent-blue;
+            margin-bottom: unset
+          }
+
+    5. styles/ftva/_card-meta.scss
+        .linked-category {
+          @include ftva-subtitle-1;
+          color: ftvatokens.$subtitle-grey;
+          margin: 0 0 12px;
+
+          &:hover {
+          color: ftvatokens.$accent-blue;
+          }
+        }
+
+    6. styles/ftva/_footer-links.scss
+        .link-wrapper {
+          .link-list {
+            .link-list-label {
+              @include ftva-subtitle-1;
+              color: ftvatokens.$grey-blue;
+              border-bottom: 1.5px ftvatokens.$accent-blue solid;
+            }
+
+    7. styles/ftva/_media-gallery.scss
+        .selected-image-title {
+          @include ftva-subtitle-1;
+          color: ftvatokens.$heading-grey;
+          margin-bottom: 4px;
+        }
+
+    8. styles/ftva/_pull-quote.scss
+        .attribution {
+          margin-left: 0px;
+          @include ftva-subtitle-1;
+          color: ftvatokens.$subtitle-grey;
+        }
+
+###   FTVA-Site
+    1. styles/series-listing-pages.scss
+        .empty-tab {
+          background-color: var(--pale-blue);
+          @include ftva-subtitle-1;
+          text-transform: none;
+          color: var(--subtitle-grey);
+          padding: 100px 0;
+          text-align: center;
+        }
+
+    2. styles/slug-pages.scss
+        .block-info-header {
+          @include ftva-subtitle-1;
+          text-align: center;
+          color: ftvaTokens.$heading-grey;
+          border-bottom: 1px solid ftvaTokens.$grey-blue;
+          padding: 8px 0;
+        }
+
+    3. pages/collections/[slug].vue
+        :deep(.linked-category) {
+          @include ftva-subtitle-1;
+        }
+
+    4. pages/events/index.vue
+        .empty-tab {
+          @include ftva-subtitle-1;
+          color: var(--subtitle-grey);
+          padding: 100px 0;
+          text-align: center;
+        }
+
+    5. pages/series/[slug.vue]
+        .empty-tab {
+          @include ftva-subtitle-1;
+          color: var(--subtitle-grey);
+          padding: 100px 0;
+          text-align: center;
+        }
+
+
+
+ftva-emphasized-subtitle
+
+
+ftva-button-link
+
+
+ftva-caption
+
