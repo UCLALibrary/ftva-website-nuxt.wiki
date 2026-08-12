@@ -2,9 +2,8 @@ overline
 
 
 ## ftva-subtitle-1
-### Components & Styles:
+### Components
     1. BlockCardThreeColumn.vue
-      day
         .day {
           @include ftva-subtitle-1;
           color: ftvatokens.$body-grey;
@@ -121,10 +120,22 @@ overline
 
 
 ## ftva-emphasized-subtitle
+### Components
+
+
+### FTVA-Site
 
 
 ## ftva-button-link
+### Components
+
+
+### FTVA-Site
 
 
 ## ftva-caption
+### Components
+
+
+### FTVA-Site
 
