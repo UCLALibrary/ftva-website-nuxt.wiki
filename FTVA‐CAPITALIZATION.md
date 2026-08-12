@@ -337,6 +337,61 @@
 
 ### Components
 
+1. `styles/ftva/_block-event-detail.scss`
+
+```
+.ftva.block-event-detail {
+    @include ftva-button-link;
+    color: ftvatokens.$medium-grey;
+```
+
+2. `styles/ftva/_block-media-with-text.scss`
+
+```
+  .text-link {
+    @include ftva-button-link;
+    line-height: 1.5;
+    color: ftvatokens.$medium-grey;
+    text-decoration: underline;
+```
+
+3. `styles/ftva/_card-meta.scss`
+
+```
+.ftva.card-meta {
+  .category {
+    @include ftva-button-link;
+    color: ftvatokens.$accent-blue;
+    margin: 0 0 12px;
+  }
+```
+
+4. `styles/ftva/_media-badge.scss`
+
+```
+  .badge-content {
+    justify-content: flex-end;
+    padding-right: 24px;
+    -webkit-clip-path: unset;
+            clip-path: unset;
+    @include ftva-button-link;
+```
+
+5. `styles/ftva/_section-wrapper.scss`
+
+```
+    // default link styles for FTVA
+    .section-link {
+        top: 11px;
+        @include ftva-button-link;
+        color: ftvatokens.$medium-grey;
+
+        text-decoration: underline;
+        text-decoration-thickness: 3px;
+        -webkit-text-decoration-color: ftvatokens.$grey-blue;
+        text-decoration-color: ftvatokens.$grey-blue;
+        text-underline-offset: 4px;
+```
 
 ### FTVA-Site
 
