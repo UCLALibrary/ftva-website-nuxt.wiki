@@ -7,7 +7,7 @@
 
 ---
 
-## These are all the places in the FTVA site that have `text-transform: uppercase;` and where they are coming from in the components.
+### These are all the places in the FTVA site that have `text-transform: uppercase;` and where they are coming from in the components and the code.
 
 ## 1. ftva-subtitle-1
 
