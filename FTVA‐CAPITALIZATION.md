@@ -1,8 +1,8 @@
-1. [`ftva-subtitle-1`](https://github.com/UCLALibrary/ftva-website-nuxt/wiki/FTVA%E2%80%90CAPITALIZATION#ftva-subtitle-1)
-2. `ftva-emphasized-subtitle`
-3. `ftva-button-link`
-4. `ftva-caption`
-5. `overline`
+1. [ftva-subtitle-1](https://github.com/UCLALibrary/ftva-website-nuxt/wiki/FTVA%E2%80%90CAPITALIZATION#ftva-subtitle-1)
+2. [ftva-emphasized-subtitle]()
+3. [ftva-button-link]()
+4. [ftva-caption]()
+5. [overline]()
 
 
 ---
