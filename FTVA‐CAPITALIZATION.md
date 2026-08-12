@@ -8,6 +8,11 @@
 ---
 
 ## ftva-subtitle-1
+
+<details>
+  <summary>Click here to expand</summary>
+  <p>This is the hidden content that appears when you click the summary.</p>
+
 ### Components
 
 1. `BlockCardThreeColumn.vue`
@@ -167,6 +172,8 @@
 ```
 
 ---
+
+</details>
 
 ## `ftva-emphasized-subtitle`
 
