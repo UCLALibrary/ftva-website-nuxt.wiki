@@ -3,7 +3,8 @@ overline
 
 ## ftva-subtitle-1
 ### Components
-    1. BlockCardThreeColumn.vue
+    1. `BlockCardThreeColumn.vue`
+```
         .day {
           @include ftva-subtitle-1;
           color: ftvatokens.$body-grey;
@@ -12,8 +13,9 @@ overline
         class="day"
         v-html="parsedFormatFullDay"
         />
-
-    2. styles/default/_filters-dropdown.scss
+```
+    2. `styles/default/_filters-dropdown.scss`
+```
         // Filter Heading
         .filter-group {
           h3 {
@@ -22,8 +24,9 @@ overline
             color: ftvatokens.$heading-grey;
           }
         }
-
-    3. styles/ftva/_block-screening-detail.scss
+```
+    3. `styles/ftva/_block-screening-detail.scss`
+```
         .ftva.block-screening-detail {
           .count {
             @include ftva-subtitle-1;
@@ -32,8 +35,9 @@ overline
             font-weight: 400;
             color: ftvatokens.$subtitle-grey;
           }
-
-    4. styles/ftva/_block-staff-article-item.scss
+```
+    4. `styles/ftva/_block-staff-article-item.scss`
+```
         .category {
             @include ftva-subtitle-1;
             font-size: 20px;
@@ -41,8 +45,9 @@ overline
             color: ftvatokens.$accent-blue;
             margin-bottom: unset
           }
-
-    5. styles/ftva/_card-meta.scss
+```
+    5. `styles/ftva/_card-meta.scss`
+```
         .linked-category {
           @include ftva-subtitle-1;
           color: ftvatokens.$subtitle-grey;
@@ -52,8 +57,9 @@ overline
           color: ftvatokens.$accent-blue;
           }
         }
-
-    6. styles/ftva/_footer-links.scss
+```
+    6. `tyles/ftva/_footer-links.scss`
+```
         .link-wrapper {
           .link-list {
             .link-list-label {
@@ -61,23 +67,26 @@ overline
               color: ftvatokens.$grey-blue;
               border-bottom: 1.5px ftvatokens.$accent-blue solid;
             }
-
-    7. styles/ftva/_media-gallery.scss
+```
+    7. `styles/ftva/_media-gallery.scss`
+```
         .selected-image-title {
           @include ftva-subtitle-1;
           color: ftvatokens.$heading-grey;
           margin-bottom: 4px;
         }
-
-    8. styles/ftva/_pull-quote.scss
+```
+    8. `styles/ftva/_pull-quote.scss`
+```
         .attribution {
           margin-left: 0px;
           @include ftva-subtitle-1;
           color: ftvatokens.$subtitle-grey;
         }
-
+```
 ### FTVA-Site
-    1. styles/series-listing-pages.scss
+    1. `styles/series-listing-pages.scss`
+```
         .empty-tab {
           background-color: var(--pale-blue);
           @include ftva-subtitle-1;
@@ -87,7 +96,8 @@ overline
           text-align: center;
         }
 
-    2. styles/slug-pages.scss
+    2. `styles/slug-pages.scss`
+```
         .block-info-header {
           @include ftva-subtitle-1;
           text-align: center;
@@ -95,45 +105,68 @@ overline
           border-bottom: 1px solid ftvaTokens.$grey-blue;
           padding: 8px 0;
         }
-
-    3. pages/collections/[slug].vue
+```
+    3. `pages/collections/[slug].vue`
+```
         :deep(.linked-category) {
           @include ftva-subtitle-1;
         }
-
-    4. pages/events/index.vue
+```
+    4. `pages/events/index.vue`
+```
         .empty-tab {
           @include ftva-subtitle-1;
           color: var(--subtitle-grey);
           padding: 100px 0;
           text-align: center;
         }
-
-    5. pages/series/[slug.vue]
+```
+    5. `pages/series/[slug.vue]`
+```
         .empty-tab {
           @include ftva-subtitle-1;
           color: var(--subtitle-grey);
           padding: 100px 0;
           text-align: center;
         }
+```
 
 
+## `ftva-emphasized-subtitle`
+### Components
+1. `BlockCardThreeColumn.vue`
+```
+        @include ftva-emphasized-subtitle;
+        color: ftvatokens.$accent-blue;
+        letter-spacing: .04px;
+        padding-top: 15px;
+        padding-bottom: 10px;
 
-## ftva-emphasized-subtitle
+        .start-date {
+          display: none;
+        }
+
+    .time-tags {
+      text-transform: uppercase;
+      @include ftva-emphasized-subtitle;
+      color: ftvatokens.$accent-blue;
+    }
+```
+
+2. `styles/default/_definition-list.scss`
+
+
+### FTVA-Site
+
+
+## `ftva-button-link`
 ### Components
 
 
 ### FTVA-Site
 
 
-## ftva-button-link
-### Components
-
-
-### FTVA-Site
-
-
-## ftva-caption
+## `ftva-caption`
 ### Components
 
 
