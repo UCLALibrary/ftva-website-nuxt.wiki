@@ -298,6 +298,8 @@
 
 1. `billy-wilder-theater.vue`
 
+<img width="974" height="453" alt="Screenshot 2026-08-12 at 9 57 05 AM" src="https://github.com/user-attachments/assets/e277425b-b8a6-4090-9340-bfc013377f24" />
+
 ```
   .section-subtitle {
     @include ftva-emphasized-subtitle;
