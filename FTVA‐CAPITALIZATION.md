@@ -459,7 +459,8 @@
 1. `styles/default/_block-simple-card.scss`
 1. `styles/default/_staff-article-item.scss`
 1. `styles/default/_card-meta.scss`
+1. `styles/default/_page-anchor.scss`
 1. `styles/dlc/_banner-featured.scss`
-1. ``
+
 
 </details>
