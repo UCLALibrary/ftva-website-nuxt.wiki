@@ -439,7 +439,26 @@
 
 ---
 
-## 5. `overline`
+---
+
+## 6. `overline`
+
+<details>
+  <summary>Click here to expand</summary>
+
+### Components
+
+1. `pages/index.vue`
+1. `pages/search.vue`
+1. `pages/series/[slug].vue`
+1. `pages/series/index.vue`
+1. `pages/touring-series/index.vue`
+
+</details>
+
+---
+
+## 6. `overline`
 
 <details>
   <summary>Click here to expand</summary>
