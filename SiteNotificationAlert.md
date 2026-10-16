@@ -36,6 +36,6 @@ It looks good. There is a problem with the
 
 
 
-/collections/television CollectionTypeSection.vue
-/collections/motion-picture CollectionTypeSection.vue
+/collections/television CollectionTypeSection.vue. 
+/collections/motion-picture CollectionTypeSection.vue. 
 /collections/watch-listen-online/ CollectionTypeSection.vue
