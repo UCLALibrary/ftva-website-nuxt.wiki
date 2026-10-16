@@ -21,3 +21,15 @@ It looks good. There is a problem with the
 | About the Archive | desktop 1180-1300px | ResponsiveImage changes sizes | http://localhost:3000/about-the-archive/ | one-column |
 | Archive Blog | all sizes | good | https://deploy-preview-384--test-ftva.netlify.app/blog/ | --- |
 | Make a Donation | all sizes | good | http://localhost:3000/donate/ | --- |
+
+### one-column issue
+1. /billy-wilder-theater/
+1. /collections/
+1. /media-licensing/
+1. /media-loans/
+1. /about-preservation/
+1. /ucla-restorations/
+1. /about-the-archive/ 
+1. /archive-research-study-center/
+1. /instructional-media-collections-services/
+
