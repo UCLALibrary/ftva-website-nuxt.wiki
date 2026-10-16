@@ -4,10 +4,10 @@ It looks good. There is a problem with the
 | Page | Size | Behavior | Link | x |
 | --- | --- | --- | --- | --- |
 | Home | all sizes | good | https://deploy-preview-384--test-ftva.netlify.app/ | --- |
-| Upcoming Events | all sizes | good | https://deploy-preview-384--test-ftva.netlify.app/events/ |
+| Upcoming Events | all sizes | good | https://deploy-preview-384--test-ftva.netlify.app/events/ | --- |
 | Calendar | all sizes | good | https://deploy-preview-384--test-ftva.netlify.app/events/?view=calendar | --- |
 | Series | all sizes | good | https://deploy-preview-384--test-ftva.netlify.app/series/ | --- |
-| Touring Series | all sizes | behavior | https://deploy-preview-384--test-ftva.netlify.app/touring-series/ | --- |
+| Touring Series | all sizes | good | https://deploy-preview-384--test-ftva.netlify.app/touring-series/ | --- |
 | Billy Wilder | desktop 1180-1300px | FlexibleMediaGalleryNewLightbox changes sizes | https://deploy-preview-384--test-ftva.netlify.app/billy-wilder-theater/ | one-column |
 | Explore Collections | desktop 1180-1300px | ResponsiveImage changes sizes | https://deploy-preview-384--test-ftva.netlify.app/collections/ | one-column |
 | Watch and Listen Online | tablet & desktop | SectionTeaserCards right gutter is off | https://deploy-preview-384--test-ftva.netlify.app/collections/watch-listen-online/ | one-column |
