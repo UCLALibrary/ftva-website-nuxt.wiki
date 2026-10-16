@@ -23,13 +23,19 @@ It looks good. There is a problem with the
 | Make a Donation | all sizes | good | http://localhost:3000/donate/ | --- |
 
 ### one-column issue
-1. /billy-wilder-theater/
-1. /collections/
-1. /media-licensing/
+1. /billy-wilder-theater/ - billy-wilder-theater.vue
+1. /collections/ - collections/index.vue
+1. /media-licensing/ - collections/index.vue
 1. /media-loans/
+1. /collection-priorities/
 1. /about-preservation/
 1. /ucla-restorations/
 1. /about-the-archive/ 
 1. /archive-research-study-center/
 1. /instructional-media-collections-services/
 
+
+
+/collections/television CollectionTypeSection.vue
+/collections/motion-picture CollectionTypeSection.vue
+/collections/watch-listen-online/ CollectionTypeSection.vue
