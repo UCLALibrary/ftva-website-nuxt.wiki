@@ -1,12 +1,12 @@
-| page | size | behavior | Link |
+| Page | Size | Behavior | Link |
 | --- | --- | --- | --- |
-| Home | size | behavior | --- |
-| Upcoming Events | size | behavior | https://deploy-preview-384--test-ftva.netlify.app/events/ |
-| Calendar | size | behavior | https://deploy-preview-384--test-ftva.netlify.app/events/?view=calendar |
-| Series | size | behavior | https://deploy-preview-384--test-ftva.netlify.app/series/ |
-| Touring Series | size | behavior | https://deploy-preview-384--test-ftva.netlify.app/touring-series/ |
-| Billy Wilder | size | behavior | https://deploy-preview-384--test-ftva.netlify.app/billy-wilder-theater/ |
-| Explore Collections | size | behavior | https://deploy-preview-384--test-ftva.netlify.app/collections/ |
+| Home | all sizes | good | https://deploy-preview-384--test-ftva.netlify.app/ |
+| Upcoming Events | all sizes | good | https://deploy-preview-384--test-ftva.netlify.app/events/ |
+| Calendar | all sizes | behavior | https://deploy-preview-384--test-ftva.netlify.app/events/?view=calendar |
+| Series | all sizes | behavior | https://deploy-preview-384--test-ftva.netlify.app/series/ |
+| Touring Series | all sizes | behavior | https://deploy-preview-384--test-ftva.netlify.app/touring-series/ |
+| Billy Wilder | desktop 1180-1300px | FlexibleMediaGalleryNewLightbox changes sizes | https://deploy-preview-384--test-ftva.netlify.app/billy-wilder-theater/ |
+| Explore Collections | desktop 1180-1300px | ResponsiveImage changes sizes | https://deploy-preview-384--test-ftva.netlify.app/collections/ |
 | Watch and Listen Online | size | behavior | https://deploy-preview-384--test-ftva.netlify.app/collections/watch-listen-online/ |
 | Donating Materials | size | behavior | http://localhost:3000/donating-materials/ |
 | Media Licensing | size | behavior | http://localhost:3000/media-licensing/ |
