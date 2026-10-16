@@ -35,7 +35,12 @@ It looks good. There is a problem with the
 1. /instructional-media-collections-services/
 
 
+---
 
-/collections/television CollectionTypeSection.vue. 
-/collections/motion-picture CollectionTypeSection.vue. 
-/collections/watch-listen-online/ CollectionTypeSection.vue
+### CollectionTypeSection.vue
+
+1. /collections/television CollectionTypeSection.vue. 
+1. /collections/motion-picture CollectionTypeSection.vue. 
+1. /collections/watch-listen-online/ CollectionTypeSection.vue
+
+
