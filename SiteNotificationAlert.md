@@ -11,24 +11,10 @@
 | Donating Materials | all sizes | good | http://localhost:3000/donating-materials/ |
 | Media Licensing | desktop 1180-1300px | FlexibleMediaGalleryNewLightbox changes sizes | http://localhost:3000/media-licensing/ |
 | Media Loans | desktop 1180-1300px | ResponsiveImage changes sizes | http://localhost:3000/media-loans/ |
-| About Preservation | size | behavior | http://localhost:3000/about-preservation/ |
-| UCLA Restorations | size | behavior | http://localhost:3000/ucla-restorations/ |
-| ARSC | size | behavior | https://deploy-preview-384--test-ftva.netlify.app/archive-research-study-center/ |
-| IMCS | size | behavior | https://deploy-preview-384--test-ftva.netlify.app/instructional-media-collections-services/ |
-| About the Archive | size | behavior | http://localhost:3000/about-the-archive/ |
-| Archive Blog | size | behavior | https://deploy-preview-384--test-ftva.netlify.app/blog/ |
-| Donate | size | behavior | http://localhost:3000/donate/ |
-
-
-| page | size | behavior |
-| page | size | behavior |
-| page | size | behavior |
-| page | size | behavior |
-| page | size | behavior |
-| page | size | behavior |
-| page | size | behavior |
-| page | size | behavior |
-| page | size | behavior |
-| page | size | behavior |
-| page | size | behavior |
-| page | size | behavior |
+| About Preservation | desktop 1180-1300px | FlexibleMediaGalleryNewLightbox changes sizes | http://localhost:3000/about-preservation/ |
+| UCLA Restorations | desktop 1180-1300px | ResponsiveImage changes sizes | http://localhost:3000/ucla-restorations/ |
+| ARSC | desktop 1180-1300px | ResponsiveImage changes sizes | https://deploy-preview-384--test-ftva.netlify.app/archive-research-study-center/ |
+| IMCS | desktop 1180-1300px | ResponsiveImage changes sizes | https://deploy-preview-384--test-ftva.netlify.app/instructional-media-collections-services/ |
+| About the Archive | desktop 1180-1300px | ResponsiveImage changes sizes | http://localhost:3000/about-the-archive/ |
+| Archive Blog | all sizes | good | https://deploy-preview-384--test-ftva.netlify.app/blog/ |
+| Donate | all sizes | good | http://localhost:3000/donate/ |
