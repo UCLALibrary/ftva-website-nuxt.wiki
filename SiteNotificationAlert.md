@@ -2,8 +2,8 @@
 | --- | --- | --- | --- |
 | Home | all sizes | good | https://deploy-preview-384--test-ftva.netlify.app/ |
 | Upcoming Events | all sizes | good | https://deploy-preview-384--test-ftva.netlify.app/events/ |
-| Calendar | all sizes | behavior | https://deploy-preview-384--test-ftva.netlify.app/events/?view=calendar |
-| Series | all sizes | behavior | https://deploy-preview-384--test-ftva.netlify.app/series/ |
+| Calendar | all sizes | good | https://deploy-preview-384--test-ftva.netlify.app/events/?view=calendar |
+| Series | all sizes | good | https://deploy-preview-384--test-ftva.netlify.app/series/ |
 | Touring Series | all sizes | behavior | https://deploy-preview-384--test-ftva.netlify.app/touring-series/ |
 | Billy Wilder | desktop 1180-1300px | FlexibleMediaGalleryNewLightbox changes sizes | https://deploy-preview-384--test-ftva.netlify.app/billy-wilder-theater/ |
 | Explore Collections | desktop 1180-1300px | ResponsiveImage changes sizes | https://deploy-preview-384--test-ftva.netlify.app/collections/ |
