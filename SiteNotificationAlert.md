@@ -25,22 +25,21 @@ It looks good. There is a problem with the
 ### one-column issue
 1. /billy-wilder-theater/ - billy-wilder-theater.vue
 1. /collections/ - collections/index.vue
-1. /media-licensing/ - collections/index.vue
-1. /media-loans/
-1. /collection-priorities/
-1. /about-preservation/
-1. /ucla-restorations/
-1. /about-the-archive/ 
-1. /archive-research-study-center/
-1. /instructional-media-collections-services/
+1. /media-licensing/ - [...slug].vue (carousel)
+1. /about-the-archive/ - [...slug].vue (carousel)
+1. /about-preservation/ - [...slug].vue (carousel)
+1. /ucla-restorations/ - [...slug].vue (image)
+1. /media-loans/ - [...slug].vue (image)
+1. /archive-research-study-center/ - ARSCIMCSSection.vue
+1. /instructional-media-collections-services/ - ARSCIMCSSection.vue
 
 
 ---
 
 ### CollectionTypeSection.vue
 
-1. /collections/television CollectionTypeSection.vue. 
-1. /collections/motion-picture CollectionTypeSection.vue. 
+1. /collections/television CollectionTypeSection.vue
+1. /collections/motion-picture CollectionTypeSection.vue
 1. /collections/watch-listen-online/ CollectionTypeSection.vue
 
 
